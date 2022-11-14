@@ -1,16 +1,17 @@
 # [CryptoGraph](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki)
 ## 프로젝트
 - [소개](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/Introduce)
+    - 기술 스택(추가예정)
 - [기능 목록](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/Introduce)
    - [백로그](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/Introduce)
 - [UI - figma](https://www.figma.com/file/h4kjQohltpf6AL6wbxsLOV/CryptoGraph?node-id=0%3A1)
-- 기술 스택
+
 ## 그라운드 룰
 - [그라운드 룰](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 ## 데일리 스크럼
 - [1주차]()
-- [2주차](https://github.com/boostcampwm-2022/web19-Boostart/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2주차]()
 ## 주간 스프린트 계획
-- [2주차 스프린트 계획]()
+- [2주차 스프린트 계획](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 ## 회고
