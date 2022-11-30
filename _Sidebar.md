@@ -32,7 +32,7 @@
   - [Day05](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-3%EC%A3%BC%EC%B0%A8:-11-25-Day05)
 - [4주차]()
   - [Day01](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-4%EC%A3%BC%EC%B0%A8:-11-28-Day01)
-  - [Day02]()
+  - [Day02](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-4%EC%A3%BC%EC%B0%A8:-11-29-Day02)
   - [Day03]()
   - [Day04]()
   - [Day05]()
