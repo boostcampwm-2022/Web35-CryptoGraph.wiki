@@ -10,7 +10,6 @@
 - [그라운드 룰](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [커밋 & 브랜치 컨벤션](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [디자인 컨벤션](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 데일리 스크럼
 
 - [1주차](https://github.com/boostcampwm-2022/Web35-CryptoGraph/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-1%EC%A3%BC%EC%B0%A8)
