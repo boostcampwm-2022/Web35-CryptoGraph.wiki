@@ -52,4 +52,4 @@
 ## 회고
 
 ## 트러블 슈팅
-- [트러블 슈팅](https://www.notion.so/boostcamp-wm/Web35-CryptoGraph-035444908f1f4beb8d4c1ba40e2beb4d)
+- [트러블 슈팅 참조](https://www.notion.so/boostcamp-wm/Web35-CryptoGraph-035444908f1f4beb8d4c1ba40e2beb4d)
